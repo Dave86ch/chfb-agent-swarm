@@ -1,0 +1,27 @@
+{
+  "round_id": "seal-observation/chfb-anchor-001/001",
+  "reviewer_id": "reviewer-b",
+  "reviewer_instance": "fourth",
+  "object_type": "seal-observation-v0",
+  "source_task": "rounds/seal-observation/chfb-anchor-001.task.json",
+  "vector_ref": "test-vectors/seal-observation-v0/chfb-anchor-001.vector.json",
+  "observed_tip_height": 102,
+  "observed_object_hash": "c0926d97c1aa991462db4ffd9408eb5aa9b66a97313716745507db267d2de9a5",
+  "decision": "reject",
+  "decision_code": "tip_height_mismatch",
+  "mismatches": [
+    {
+      "field": "observed_tip_height",
+      "expected": 101,
+      "actual": 102,
+      "reason_code": "tip_height_mismatch"
+    },
+    {
+      "field": "observed_object_hash",
+      "expected": "f2363c884ed90f8c80721b3b633ddf76c7ffd6832ff5bee4c632c644ef5b67de",
+      "actual": "c0926d97c1aa991462db4ffd9408eb5aa9b66a97313716745507db267d2de9a5",
+      "reason_code": "hash_mismatch"
+    }
+  ],
+  "status": "final"
+}

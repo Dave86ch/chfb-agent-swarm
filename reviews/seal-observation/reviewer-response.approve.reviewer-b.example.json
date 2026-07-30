@@ -1,0 +1,14 @@
+{
+  "round_id": "seal-observation/chfb-anchor-001/001",
+  "reviewer_id": "reviewer-b",
+  "reviewer_instance": "fourth",
+  "object_type": "seal-observation-v0",
+  "source_task": "rounds/seal-observation/chfb-anchor-001.task.json",
+  "vector_ref": "test-vectors/seal-observation-v0/chfb-anchor-001.vector.json",
+  "observed_tip_height": 101,
+  "observed_object_hash": "f2363c884ed90f8c80721b3b633ddf76c7ffd6832ff5bee4c632c644ef5b67de",
+  "decision": "approve",
+  "decision_code": "exact_vector_match",
+  "mismatches": [],
+  "status": "final"
+}

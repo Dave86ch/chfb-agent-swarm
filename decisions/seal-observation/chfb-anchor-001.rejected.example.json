@@ -1,0 +1,31 @@
+{
+  "round_id": "seal-observation/chfb-anchor-001/001",
+  "object_type": "seal-observation-v0",
+  "object_hash": "c0926d97c1aa991462db4ffd9408eb5aa9b66a97313716745507db267d2de9a5",
+  "result": "rejected",
+  "result_code": "two_of_three_reject",
+  "support_count": 0,
+  "reject_count": 2,
+  "review_refs": [
+    "reviews/seal-observation/reviewer-response.reject.reviewer-a.example.json",
+    "reviews/seal-observation/reviewer-response.reject.example.json"
+  ],
+  "mismatch_summary": [
+    {
+      "field": "observed_tip_height",
+      "expected": 101,
+      "actual": 102,
+      "reason_code": "tip_height_mismatch"
+    },
+    {
+      "field": "observed_object_hash",
+      "expected": "f2363c884ed90f8c80721b3b633ddf76c7ffd6832ff5bee4c632c644ef5b67de",
+      "actual": "c0926d97c1aa991462db4ffd9408eb5aa9b66a97313716745507db267d2de9a5",
+      "reason_code": "hash_mismatch"
+    }
+  ],
+  "notes": [
+    "Rejected under the default 2-of-3 lab quorum rule.",
+    "Both referenced reviews observed a stale chain tip and a different object hash."
+  ]
+}

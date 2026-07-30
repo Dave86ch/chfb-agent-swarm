@@ -1,0 +1,18 @@
+{
+  "round_id": "seal-observation/chfb-anchor-001/001",
+  "object_type": "seal-observation-v0",
+  "object_hash": "f2363c884ed90f8c80721b3b633ddf76c7ffd6832ff5bee4c632c644ef5b67de",
+  "result": "accepted",
+  "result_code": "two_of_three_approve",
+  "support_count": 2,
+  "reject_count": 0,
+  "review_refs": [
+    "reviews/seal-observation/reviewer-response.schema.example.json",
+    "reviews/seal-observation/reviewer-response.approve.reviewer-b.example.json"
+  ],
+  "mismatch_summary": [],
+  "notes": [
+    "Accepted under the default 2-of-3 lab quorum rule.",
+    "Both referenced reviews matched the pinned observation vector."
+  ]
+}

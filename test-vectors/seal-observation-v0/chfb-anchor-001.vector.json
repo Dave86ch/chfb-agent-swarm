@@ -1,0 +1,46 @@
+{
+  "vector_id": "seal-observation-v0/chfb-anchor-001",
+  "object_type": "seal-observation-v0",
+  "hash_scheme": {
+    "algorithm": "sha256-tagged",
+    "tag": "chfb-agent-swarm/seal-observation-v0",
+    "field_framing": "u64be(name_len)||name||u64be(value_len)||value",
+    "hashed_fields": [
+      "network",
+      "contract_id",
+      "anchor_txid",
+      "vout",
+      "confirmed",
+      "block_height",
+      "block_hash",
+      "spent",
+      "spender_txid",
+      "observed_at_height"
+    ]
+  },
+  "object": {
+    "object_type": "seal-observation-v0",
+    "network": "regtest",
+    "contract_id": "rgb:uvx_L2s2-aZmpfbP-eajMnnr-CXDJKiI-FEd05xG-q6IM5CU",
+    "anchor_txid": "384c5f03c82f5ef3fb21e0cdd72e1d41e25a54cd44d978e0a4062af0d247cbf9",
+    "vout": 1,
+    "outpoint": "384c5f03c82f5ef3fb21e0cdd72e1d41e25a54cd44d978e0a4062af0d247cbf9:1",
+    "confirmed": false,
+    "block_height": null,
+    "block_hash": null,
+    "spent": false,
+    "spender_txid": null,
+    "wallet_ref": "example-wallet",
+    "evidence_refs": [
+      "CHFb_RGB_PROJECT_DOCUMENTATION.md:42",
+      "CHFb_RGB_PROJECT_DOCUMENTATION.md:157"
+    ],
+    "observed_at_height": 101
+  },
+  "expected_hash": "f2363c884ed90f8c80721b3b633ddf76c7ffd6832ff5bee4c632c644ef5b67de",
+  "notes": [
+    "Observed from the local regtest Bitcoin Core + Esplora stack.",
+    "First real seal-observation-v0 golden vector for the swarm.",
+    "The non-hashed wallet_ref uses a public-safe example label."
+  ]
+}

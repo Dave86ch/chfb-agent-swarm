@@ -1,0 +1,29 @@
+{
+  "round_id": "seal-observation/chfb-anchor-001/002",
+  "object_type": "seal-observation-v0",
+  "object_hash": "cacd2ffe4d9d3011b14908971a1e649cb477c1dec278149048397ba925ccc692",
+  "result": "rejected",
+  "result_code": "threshold_reject",
+  "support_count": 0,
+  "reject_count": 2,
+  "approval_threshold": 2,
+  "rejection_threshold": 2,
+  "review_refs": [
+    "reviews/seal-observation/reviewer-response.generated.reviewer-a.json",
+    "reviews/seal-observation/reviewer-response.generated.reviewer-b.json"
+  ],
+  "mismatch_summary": [
+    {
+      "field": "observed_object_hash",
+      "expected": "cacd2ffe4d9d3011b14908971a1e649cb477c1dec278149048397ba925ccc692",
+      "actual": "32a6ded224fd318ee61134769b79900b582087d1fb0994855d5948abf4c2e781",
+      "reason_code": "hash_mismatch"
+    },
+    {
+      "field": "observed_object_hash",
+      "expected": "cacd2ffe4d9d3011b14908971a1e649cb477c1dec278149048397ba925ccc692",
+      "actual": "32a6ded224fd318ee61134769b79900b582087d1fb0994855d5948abf4c2e781",
+      "reason_code": "hash_mismatch"
+    }
+  ]
+}

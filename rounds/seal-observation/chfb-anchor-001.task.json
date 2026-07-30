@@ -1,0 +1,54 @@
+{
+  "protocol_version": "0.1",
+  "project": "chfb-agent-swarm",
+  "round_id": "seal-observation/chfb-anchor-001/001",
+  "object_type": "seal-observation-v0",
+  "requested_action": "observe_and_review",
+  "created_by_role": "coordinator",
+  "created_at": "2026-03-21T00:00:00+01:00",
+  "source_ref": "seal-observation/seal-observation/chfb-anchor-001.json",
+  "vector_ref": "test-vectors/seal-observation-v0/chfb-anchor-001.vector.json",
+  "target": {
+    "contract_id": "rgb:uvx_L2s2-aZmpfbP-eajMnnr-CXDJKiI-FEd05xG-q6IM5CU",
+    "anchor_txid": "384c5f03c82f5ef3fb21e0cdd72e1d41e25a54cd44d978e0a4062af0d247cbf9",
+    "vout": 1,
+    "outpoint": "384c5f03c82f5ef3fb21e0cdd72e1d41e25a54cd44d978e0a4062af0d247cbf9:1"
+  },
+  "chain_sources": {
+    "esplora_base": "http://127.0.0.1:3000",
+    "status_path": "/tx/<anchor_txid>/status",
+    "outspend_path": "/tx/<anchor_txid>/outspend/<vout>",
+    "tip_height_path": "/blocks/tip/height",
+    "bitcoin_rpc_check": "bitcoin-cli -regtest -datadir=\"<bitcoin-data-dir>\" -rpcuser=\"<rpc-user>\" -rpcpassword=\"<rpc-password>\" gettxout <anchor_txid> <vout> true"
+  },
+  "required_chain_height": 101,
+  "required_fields": [
+    "network",
+    "contract_id",
+    "anchor_txid",
+    "vout",
+    "outpoint",
+    "confirmed",
+    "block_height",
+    "block_hash",
+    "spent",
+    "spender_txid",
+    "observed_at_height"
+  ],
+  "constraints": [
+    "deterministic-hash-required",
+    "exact-vector-match",
+    "stale-if-tip-differs"
+  ],
+  "acceptance_rule": {
+    "tip_height_must_equal": 101,
+    "object_must_match_vector": true,
+    "hash_must_equal": "f2363c884ed90f8c80721b3b633ddf76c7ffd6832ff5bee4c632c644ef5b67de",
+    "reject_on": [
+      "tip_height_mismatch",
+      "observation_mismatch",
+      "hash_mismatch",
+      "source_query_failure"
+    ]
+  }
+}

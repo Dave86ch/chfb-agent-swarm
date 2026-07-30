@@ -1,0 +1,32 @@
+{
+  "round_id": "seal-observation/chfb-anchor-001/001",
+  "object_type": "seal-observation-v0",
+  "task_ref": "rounds/seal-observation/chfb-anchor-001.task.json",
+  "source_ref": "seal-observation/seal-observation/chfb-anchor-001.json",
+  "vector_ref": "test-vectors/seal-observation-v0/chfb-anchor-001.vector.json",
+  "observed_object_ref": "seal-observation/seal-observation/chfb-anchor-001.observed.run-001.json",
+  "observed_tip_height": 225,
+  "observed_object_hash": "eac21034952d918f249bfc01674a55934fc3ee9661a760945bfffaef9754ef2a",
+  "recommended_decision": "reject",
+  "status": "stale_or_mismatched",
+  "mismatches": [
+    {
+      "field": "observed_tip_height",
+      "expected": 101,
+      "actual": 225,
+      "reason_code": "tip_height_mismatch"
+    },
+    {
+      "field": "observed_object_hash",
+      "expected": "f2363c884ed90f8c80721b3b633ddf76c7ffd6832ff5bee4c632c644ef5b67de",
+      "actual": "eac21034952d918f249bfc01674a55934fc3ee9661a760945bfffaef9754ef2a",
+      "reason_code": "hash_mismatch"
+    },
+    {
+      "field": "observed_at_height",
+      "expected": 101,
+      "actual": 225,
+      "reason_code": "object_mismatch"
+    }
+  ]
+}

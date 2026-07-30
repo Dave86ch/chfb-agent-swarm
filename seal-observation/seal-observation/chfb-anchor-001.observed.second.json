@@ -1,0 +1,19 @@
+{
+  "object_type": "seal-observation-v0",
+  "network": "regtest",
+  "contract_id": "rgb:uvx_L2s2-aZmpfbP-eajMnnr-CXDJKiI-FEd05xG-q6IM5CU",
+  "anchor_txid": "384c5f03c82f5ef3fb21e0cdd72e1d41e25a54cd44d978e0a4062af0d247cbf9",
+  "vout": 1,
+  "outpoint": "384c5f03c82f5ef3fb21e0cdd72e1d41e25a54cd44d978e0a4062af0d247cbf9:1",
+  "confirmed": false,
+  "block_height": null,
+  "block_hash": null,
+  "spent": false,
+  "spender_txid": null,
+  "wallet_ref": "example-wallet",
+  "evidence_refs": [
+    "CHFb_RGB_PROJECT_DOCUMENTATION.md:42",
+    "CHFb_RGB_PROJECT_DOCUMENTATION.md:157"
+  ],
+  "observed_at_height": 274
+}

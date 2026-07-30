@@ -1,0 +1,19 @@
+{
+  "round_id": "seal-observation/chfb-anchor-001/002",
+  "reviewer_id": "reviewer-b",
+  "reviewer_instance": "fourth",
+  "object_type": "seal-observation-v0",
+  "object_hash": "32a6ded224fd318ee61134769b79900b582087d1fb0994855d5948abf4c2e781",
+  "observed_tip_height": 304,
+  "decision": "reject",
+  "decision_code": "object_hash_mismatch",
+  "mismatches": [
+    {
+      "field": "observed_object_hash",
+      "expected": "cacd2ffe4d9d3011b14908971a1e649cb477c1dec278149048397ba925ccc692",
+      "actual": "32a6ded224fd318ee61134769b79900b582087d1fb0994855d5948abf4c2e781",
+      "reason_code": "hash_mismatch"
+    }
+  ],
+  "status": "final"
+}
